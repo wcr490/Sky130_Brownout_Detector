@@ -1,0 +1,32 @@
+# Secrets & local environment
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*credential*
+*password*
+
+# Python / OS / Editor
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+*.swp
+*~
+
+# EDA / Simulation temporary & binary run artifacts
+CDS.log*
+*.cdslck
+*.ahdlSimDB/
+*.raw
+*.psf
+*.psf/
+*.ext
+*.sim
+*.nodes
+*.res.ext
+*.lyrdb
+magic_last.log
+*.log~

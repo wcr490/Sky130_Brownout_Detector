@@ -1,0 +1,134 @@
+
+Circuit 1 cell sky130_fd_pr__res_xhigh_po_0p69 and Circuit 2 cell sky130_fd_pr__res_xhigh_po_0p69 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__res_xhigh_po_0p69 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__res_xhigh_po_0p69 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__res_xhigh_po_0p69 |Circuit 2: sky130_fd_pr__res_xhigh_po_0p69 
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__res_xhigh_po_0p69 and sky130_fd_pr__res_xhigh_po_0p69 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__nfet_01v8 and Circuit 2 cell sky130_fd_pr__nfet_01v8 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_01v8 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_01v8 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__nfet_01v8         |Circuit 2: sky130_fd_pr__nfet_01v8         
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__nfet_01v8 and sky130_fd_pr__nfet_01v8 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__res_xhigh_po_0p35 and Circuit 2 cell sky130_fd_pr__res_xhigh_po_0p35 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__res_xhigh_po_0p35 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__res_xhigh_po_0p35 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__res_xhigh_po_0p35 |Circuit 2: sky130_fd_pr__res_xhigh_po_0p35 
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__res_xhigh_po_0p35 and sky130_fd_pr__res_xhigh_po_0p35 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__pfet_01v8_lvt and Circuit 2 cell sky130_fd_pr__pfet_01v8_lvt are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__pfet_01v8_lvt is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__pfet_01v8_lvt is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__pfet_01v8_lvt     |Circuit 2: sky130_fd_pr__pfet_01v8_lvt     
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__pfet_01v8_lvt and sky130_fd_pr__pfet_01v8_lvt are equivalent.
+
+Circuit 1 cell sky130_fd_pr__pfet_01v8 and Circuit 2 cell sky130_fd_pr__pfet_01v8 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__pfet_01v8 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__pfet_01v8 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__pfet_01v8         |Circuit 2: sky130_fd_pr__pfet_01v8         
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__pfet_01v8 and sky130_fd_pr__pfet_01v8 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__cap_mim_m3_1 and Circuit 2 cell sky130_fd_pr__cap_mim_m3_1 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__cap_mim_m3_1 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__cap_mim_m3_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__cap_mim_m3_1      |Circuit 2: sky130_fd_pr__cap_mim_m3_1      
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__cap_mim_m3_1 and sky130_fd_pr__cap_mim_m3_1 are equivalent.
+
+Class SKY130_BOD_TOP_FLAT (0):  Merged 36 parallel devices.
+Class SKY130_BOD_TOP_FLAT (0):  Merged 24 series devices.
+Class SKY130_BOD_OA (1):  Merged 20 parallel devices.
+Class SKY130_BOD_OA (1):  Merged 24 series devices.
+Subcircuit summary:
+Circuit 1: SKY130_BOD_TOP_FLAT             |Circuit 2: SKY130_BOD_OA                   
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__res_xhigh_po_0p69 (11->3)    |sky130_fd_pr__res_xhigh_po_0p69 (11->3)    
+sky130_fd_pr__nfet_01v8 (36->16)           |sky130_fd_pr__nfet_01v8 (36->16)           
+sky130_fd_pr__res_xhigh_po_0p35 (18->2)    |sky130_fd_pr__res_xhigh_po_0p35 (18->2)    
+sky130_fd_pr__pfet_01v8_lvt (11->5)        |sky130_fd_pr__pfet_01v8_lvt (11->5)        
+sky130_fd_pr__pfet_01v8 (22->14)           |sky130_fd_pr__pfet_01v8 (22->14)           
+sky130_fd_pr__cap_mim_m3_1 (6->4)          |sky130_fd_pr__cap_mim_m3_1 (6->4)          
+Number of devices: 44                      |Number of devices: 44                      
+Number of nets: 24                         |Number of nets: 24                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely with property errors.
+sky130_fd_pr__res_xhigh_po_0p35:41 vs. sky130_fd_pr__res_xhigh_po_0p35:XBE_BIAS0:
+Property w in circuit2 has no matching property in circuit1
+sky130_fd_pr__res_xhigh_po_0p35:3 vs. sky130_fd_pr__res_xhigh_po_0p35:XRF0:
+Property w in circuit2 has no matching property in circuit1
+sky130_fd_pr__res_xhigh_po_0p69:42 vs. sky130_fd_pr__res_xhigh_po_0p69:XBE_HYST_R:
+Property w in circuit2 has no matching property in circuit1
+sky130_fd_pr__res_xhigh_po_0p69:2 vs. sky130_fd_pr__res_xhigh_po_0p69:XBE_LOW0_0:
+Property w in circuit2 has no matching property in circuit1
+sky130_fd_pr__res_xhigh_po_0p69:0 vs. sky130_fd_pr__res_xhigh_po_0p69:XBE_UP0_0:
+Property w in circuit2 has no matching property in circuit1
+
+Subcircuit pins:
+Circuit 1: SKY130_BOD_TOP_FLAT             |Circuit 2: SKY130_BOD_OA                   
+-------------------------------------------|-------------------------------------------
+REF                                        |REF                                        
+INHIBIT                                    |INHIBIT                                    
+OUT                                        |OUT                                        
+BE_BIAS                                    |BE_BIAS                                    
+VDD                                        |VDD                                        
+OUT_B                                      |OUT_B                                      
+VSS_D                                      |VSS_D                                      
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes SKY130_BOD_TOP_FLAT and SKY130_BOD_OA are equivalent.
+
+Final result: Circuits match uniquely.
+Property errors were found.
+
+The following cells had property errors:
+ SKY130_BOD_TOP_FLAT

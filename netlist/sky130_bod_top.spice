@@ -1,0 +1,91 @@
+* Exact OA schematic netlist for SKY130_BOD/SKY130_BOD_TOP (merge_psub=False)
+.subckt SKY130_BOD_SCH VDD VSS_A VSS_D BE_BIAS REF INHIBIT OUT OUT_B
+XXBE_BIAS0 BE_BIAS BE_BIAS1 VSS_A sky130_fd_pr__res_xhigh_po_0p35 w=0.35 l=43.65
+XXBE_BIAS1 BE_BIAS1 BE_BIAS2 VSS_A sky130_fd_pr__res_xhigh_po_0p35 w=0.35 l=43.65
+XXBE_BIAS10 BE_BIAS10 BE_BIAS11 VSS_A sky130_fd_pr__res_xhigh_po_0p35 w=0.35 l=43.65
+XXBE_BIAS11 BE_BIAS11 VSS_A VSS_A sky130_fd_pr__res_xhigh_po_0p35 w=0.35 l=43.65
+XXBE_BIAS2 BE_BIAS2 BE_BIAS3 VSS_A sky130_fd_pr__res_xhigh_po_0p35 w=0.35 l=43.65
+XXBE_BIAS3 BE_BIAS3 BE_BIAS4 VSS_A sky130_fd_pr__res_xhigh_po_0p35 w=0.35 l=43.65
+XXBE_BIAS4 BE_BIAS4 BE_BIAS5 VSS_A sky130_fd_pr__res_xhigh_po_0p35 w=0.35 l=43.65
+XXBE_BIAS5 BE_BIAS5 BE_BIAS6 VSS_A sky130_fd_pr__res_xhigh_po_0p35 w=0.35 l=43.65
+XXBE_BIAS6 BE_BIAS6 BE_BIAS7 VSS_A sky130_fd_pr__res_xhigh_po_0p35 w=0.35 l=43.65
+XXBE_BIAS7 BE_BIAS7 BE_BIAS8 VSS_A sky130_fd_pr__res_xhigh_po_0p35 w=0.35 l=43.65
+XXBE_BIAS8 BE_BIAS8 BE_BIAS9 VSS_A sky130_fd_pr__res_xhigh_po_0p35 w=0.35 l=43.65
+XXBE_BIAS9 BE_BIAS9 BE_BIAS10 VSS_A sky130_fd_pr__res_xhigh_po_0p35 w=0.35 l=43.65
+XXBE_BIASP BE_BIAS BE_BIAS VDD VDD sky130_fd_pr__pfet_01v8_lvt w=0.84 l=0.5 ad=0.2436 as=0.2436 pd=2.26 ps=2.26
+XXBE_COMPN N_SAFE SAFE_LOCAL VSS_A VSS_A sky130_fd_pr__nfet_01v8 w=0.42 l=0.5 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
+XXBE_COMPP N_SAFE SAFE_LOCAL VDD VDD sky130_fd_pr__pfet_01v8 w=0.84 l=0.5 ad=0.2436 as=0.2436 pd=2.26 ps=2.26
+XXBE_GUARDN1 SAFE_LOCAL BE_NOTRAW VSS_A VSS_A sky130_fd_pr__nfet_01v8 w=0.42 l=0.5 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
+XXBE_GUARDN2 SAFE_LOCAL INHIBIT VSS_A VSS_A sky130_fd_pr__nfet_01v8 w=0.42 l=0.5 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
+XXBE_GUARDP1 BE_GUARDMID BE_NOTRAW VDD VDD sky130_fd_pr__pfet_01v8 w=0.84 l=0.5 ad=0.2436 as=0.2436 pd=2.26 ps=2.26
+XXBE_GUARDP2 SAFE_LOCAL INHIBIT BE_GUARDMID VDD sky130_fd_pr__pfet_01v8 w=0.84 l=0.5 ad=0.2436 as=0.2436 pd=2.26 ps=2.26
+XXBE_HYST_P BE_BYPASS OUT_B VDD VDD sky130_fd_pr__pfet_01v8_lvt w=0.84 l=0.5 ad=0.2436 as=0.2436 pd=2.26 ps=2.26
+XXBE_HYST_R VDD BE_BYPASS VSS_A sky130_fd_pr__res_xhigh_po_0p69 w=0.69 l=34.365
+XXBE_LOAD1_0 BE_MIRROR BE_MIRROR VSS_A VSS_A sky130_fd_pr__nfet_01v8 w=1.26 l=6 ad=0.3654 as=0.3654 pd=3.10 ps=3.10
+XXBE_LOAD1_1 BE_MIRROR BE_MIRROR VSS_A VSS_A sky130_fd_pr__nfet_01v8 w=1.26 l=6 ad=0.3654 as=0.3654 pd=3.10 ps=3.10
+XXBE_LOAD1_2 BE_MIRROR BE_MIRROR VSS_A VSS_A sky130_fd_pr__nfet_01v8 w=1.26 l=6 ad=0.3654 as=0.3654 pd=3.10 ps=3.10
+XXBE_LOAD1_3 BE_MIRROR BE_MIRROR VSS_A VSS_A sky130_fd_pr__nfet_01v8 w=1.26 l=6 ad=0.3654 as=0.3654 pd=3.10 ps=3.10
+XXBE_LOAD2_0 BE_ANALOG BE_MIRROR VSS_A VSS_A sky130_fd_pr__nfet_01v8 w=1.26 l=6 ad=0.3654 as=0.3654 pd=3.10 ps=3.10
+XXBE_LOAD2_1 BE_ANALOG BE_MIRROR VSS_A VSS_A sky130_fd_pr__nfet_01v8 w=1.26 l=6 ad=0.3654 as=0.3654 pd=3.10 ps=3.10
+XXBE_LOAD2_2 BE_ANALOG BE_MIRROR VSS_A VSS_A sky130_fd_pr__nfet_01v8 w=1.26 l=6 ad=0.3654 as=0.3654 pd=3.10 ps=3.10
+XXBE_LOAD2_3 BE_ANALOG BE_MIRROR VSS_A VSS_A sky130_fd_pr__nfet_01v8 w=1.26 l=6 ad=0.3654 as=0.3654 pd=3.10 ps=3.10
+XXBE_LOW0_0 BE_SENSE BE_LOW0M VSS_A sky130_fd_pr__res_xhigh_po_0p69 w=0.69 l=42.99
+XXBE_LOW0_1 BE_LOW0M BE_LOW1 VSS_A sky130_fd_pr__res_xhigh_po_0p69 w=0.69 l=42.99
+XXBE_LOW1_0 BE_LOW1 BE_LOW1M VSS_A sky130_fd_pr__res_xhigh_po_0p69 w=0.69 l=42.99
+XXBE_LOW1_1 BE_LOW1M VSS_A VSS_A sky130_fd_pr__res_xhigh_po_0p69 w=0.69 l=42.99
+XXBE_RAWN BE_NOTRAW BE_ANALOG VSS_A VSS_A sky130_fd_pr__nfet_01v8 w=0.42 l=0.5 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
+XXBE_RAWP BE_NOTRAW BE_ANALOG VDD VDD sky130_fd_pr__pfet_01v8 w=0.84 l=0.5 ad=0.2436 as=0.2436 pd=2.26 ps=2.26
+XXBE_REF_0 BE_ANALOG REF BE_TAIL VDD sky130_fd_pr__pfet_01v8_lvt w=2.52 l=6 ad=0.7308 as=0.7308 pd=5.62 ps=5.62
+XXBE_REF_1 BE_ANALOG REF BE_TAIL VDD sky130_fd_pr__pfet_01v8_lvt w=2.52 l=6 ad=0.7308 as=0.7308 pd=5.62 ps=5.62
+XXBE_REF_2 BE_ANALOG REF BE_TAIL VDD sky130_fd_pr__pfet_01v8_lvt w=2.52 l=6 ad=0.7308 as=0.7308 pd=5.62 ps=5.62
+XXBE_REF_3 BE_ANALOG REF BE_TAIL VDD sky130_fd_pr__pfet_01v8_lvt w=2.52 l=6 ad=0.7308 as=0.7308 pd=5.62 ps=5.62
+XXBE_SIG_0 BE_MIRROR BE_SENSE BE_TAIL VDD sky130_fd_pr__pfet_01v8_lvt w=2.52 l=6 ad=0.7308 as=0.7308 pd=5.62 ps=5.62
+XXBE_SIG_1 BE_MIRROR BE_SENSE BE_TAIL VDD sky130_fd_pr__pfet_01v8_lvt w=2.52 l=6 ad=0.7308 as=0.7308 pd=5.62 ps=5.62
+XXBE_SIG_2 BE_MIRROR BE_SENSE BE_TAIL VDD sky130_fd_pr__pfet_01v8_lvt w=2.52 l=6 ad=0.7308 as=0.7308 pd=5.62 ps=5.62
+XXBE_SIG_3 BE_MIRROR BE_SENSE BE_TAIL VDD sky130_fd_pr__pfet_01v8_lvt w=2.52 l=6 ad=0.7308 as=0.7308 pd=5.62 ps=5.62
+XXBE_TAIL BE_TAIL BE_BIAS VDD VDD sky130_fd_pr__pfet_01v8_lvt w=0.84 l=0.5 ad=0.2436 as=0.2436 pd=2.26 ps=2.26
+XXBE_UP0_0 BE_BYPASS BE_UP0M VSS_A sky130_fd_pr__res_xhigh_po_0p69 w=0.69 l=42.99
+XXBE_UP0_1 BE_UP0M BE_UP1 VSS_A sky130_fd_pr__res_xhigh_po_0p69 w=0.69 l=42.99
+XXBE_UP1_0 BE_UP1 BE_UP1M VSS_A sky130_fd_pr__res_xhigh_po_0p69 w=0.69 l=42.99
+XXBE_UP1_1 BE_UP1M BE_UP2 VSS_A sky130_fd_pr__res_xhigh_po_0p69 w=0.69 l=42.99
+XXBE_UP2_0 BE_UP2 BE_UP2M VSS_A sky130_fd_pr__res_xhigh_po_0p69 w=0.69 l=42.99
+XXBE_UP2_1 BE_UP2M BE_SENSE VSS_A sky130_fd_pr__res_xhigh_po_0p69 w=0.69 l=42.99
+XXBUF1_N BUF_B1 SCHM_B VSS_D VSS_D sky130_fd_pr__nfet_01v8 w=0.42 l=0.15 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
+XXBUF1_P BUF_B1 SCHM_B VDD VDD sky130_fd_pr__pfet_01v8 w=0.84 l=0.15 ad=0.2436 as=0.2436 pd=2.26 ps=2.26
+XXBUF2A_N BUF_B2B BUF_B1 VSS_D VSS_D sky130_fd_pr__nfet_01v8 w=0.84 l=0.15 m=2 ad=0.2436 as=0.2436 pd=2.26 ps=2.26
+XXBUF2A_P BUF_B2B BUF_B1 VDD VDD sky130_fd_pr__pfet_01v8 w=1.68 l=0.15 m=2 ad=0.4872 as=0.4872 pd=3.94 ps=3.94
+XXBUF2B_N BUF_B2P BUF_B1B VSS_D VSS_D sky130_fd_pr__nfet_01v8 w=0.84 l=0.15 m=2 ad=0.2436 as=0.2436 pd=2.26 ps=2.26
+XXBUF2B_P BUF_B2P BUF_B1B VDD VDD sky130_fd_pr__pfet_01v8 w=1.68 l=0.15 m=2 ad=0.4872 as=0.4872 pd=3.94 ps=3.94
+XXBUF3A_N OUT BUF_B2B VSS_D VSS_D sky130_fd_pr__nfet_01v8 w=1.68 l=0.15 m=4 ad=0.4872 as=0.4872 pd=3.94 ps=3.94
+XXBUF3A_P OUT BUF_B2B VDD VDD sky130_fd_pr__pfet_01v8 w=3.36 l=0.15 m=4 ad=0.9744 as=0.9744 pd=7.30 ps=7.30
+XXBUF3B_N OUT_B BUF_B2P VSS_D VSS_D sky130_fd_pr__nfet_01v8 w=1.68 l=0.15 m=4 ad=0.4872 as=0.4872 pd=3.94 ps=3.94
+XXBUF3B_P OUT_B BUF_B2P VDD VDD sky130_fd_pr__pfet_01v8 w=3.36 l=0.15 m=4 ad=0.9744 as=0.9744 pd=7.30 ps=7.30
+XXCF1 FILT VSS_D sky130_fd_pr__cap_mim_m3_1 w=12.2 l=12.2
+XXCF2 FILT VSS_D sky130_fd_pr__cap_mim_m3_1 w=12.2 l=12.2
+XXC_BIAS_M BE_BIAS VDD sky130_fd_pr__cap_mim_m3_1 w=10 l=9
+XXC_DEC_M VDD VSS_D sky130_fd_pr__cap_mim_m3_1 w=23 l=9
+XXC_SENSE BE_SENSE VSS_A sky130_fd_pr__cap_mim_m3_1 w=9 l=9
+XXC_VDD_M VDD VSS_A sky130_fd_pr__cap_mim_m3_1 w=35 l=7.5
+XXM_CBIAS VDD BE_BIAS VDD VDD sky130_fd_pr__pfet_01v8 w=8.0 l=5.0 ad=2.320 as=2.320 pd=16.58 ps=16.58
+XXM_CDEC0 VSS_D VDD VSS_D VSS_D sky130_fd_pr__nfet_01v8 w=5.5 l=7.5 ad=1.595 as=1.595 pd=11.58 ps=11.58
+XXM_CDEC1 VSS_D VDD VSS_D VSS_D sky130_fd_pr__nfet_01v8 w=5.5 l=7.5 ad=1.595 as=1.595 pd=11.58 ps=11.58
+XXM_CDEC2 VSS_D VDD VSS_D VSS_D sky130_fd_pr__nfet_01v8 w=5.5 l=7.5 ad=1.595 as=1.595 pd=11.58 ps=11.58
+XXM_CVDD0 VSS_A VDD VSS_A VSS_A sky130_fd_pr__nfet_01v8 w=8.5 l=6.5 ad=2.465 as=2.465 pd=17.58 ps=17.58
+XXM_CVDD1 VSS_A VDD VSS_A VSS_A sky130_fd_pr__nfet_01v8 w=8.5 l=6.5 ad=2.465 as=2.465 pd=17.58 ps=17.58
+XXM_CVDD2 VSS_A VDD VSS_A VSS_A sky130_fd_pr__nfet_01v8 w=8.5 l=6.5 ad=2.465 as=2.465 pd=17.58 ps=17.58
+XXM_CVDD3 VSS_A VDD VSS_A VSS_A sky130_fd_pr__nfet_01v8 w=8.5 l=6.5 ad=2.465 as=2.465 pd=17.58 ps=17.58
+XXRF0 SAFE_LOCAL RF1 VSS_D sky130_fd_pr__res_xhigh_po_0p35 w=0.35 l=22
+XXRF1 RF1 RF2 VSS_D sky130_fd_pr__res_xhigh_po_0p35 w=0.35 l=22
+XXRF2 RF2 RF3 VSS_D sky130_fd_pr__res_xhigh_po_0p35 w=0.35 l=22
+XXRF3 RF3 RF4 VSS_D sky130_fd_pr__res_xhigh_po_0p35 w=0.35 l=22
+XXRF4 RF4 RF5 VSS_D sky130_fd_pr__res_xhigh_po_0p35 w=0.35 l=22
+XXRF5 RF5 FILT VSS_D sky130_fd_pr__res_xhigh_po_0p35 w=0.35 l=22
+XXSCH_N1 SCH_NM FILT VSS_D VSS_D sky130_fd_pr__nfet_01v8 w=0.84 l=0.5 ad=0.2436 as=0.2436 pd=2.26 ps=2.26
+XXSCH_N2 SCHM_B FILT SCH_NM VSS_D sky130_fd_pr__nfet_01v8 w=0.84 l=0.5 ad=0.2436 as=0.2436 pd=2.26 ps=2.26
+XXSCH_NF VDD SCHM_B SCH_NM VSS_D sky130_fd_pr__nfet_01v8 w=0.84 l=0.5 ad=0.2436 as=0.2436 pd=2.26 ps=2.26
+XXSCH_P1 SCH_PM FILT VDD VDD sky130_fd_pr__pfet_01v8 w=1.68 l=0.5 ad=0.4872 as=0.4872 pd=3.94 ps=3.94
+XXSCH_P2 SCHM_B FILT SCH_PM VDD sky130_fd_pr__pfet_01v8 w=1.68 l=0.5 ad=0.4872 as=0.4872 pd=3.94 ps=3.94
+XXSCH_PF VSS_D SCHM_B SCH_PM VDD sky130_fd_pr__pfet_01v8 w=1.68 l=0.5 ad=0.4872 as=0.4872 pd=3.94 ps=3.94
+XXTG_N SCHM_B VDD BUF_B1B VSS_D sky130_fd_pr__nfet_01v8 w=0.42 l=0.15 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
+XXTG_P SCHM_B VSS_D BUF_B1B VDD sky130_fd_pr__pfet_01v8 w=0.84 l=0.15 ad=0.2436 as=0.2436 pd=2.26 ps=2.26
+.ends SKY130_BOD_SCH

@@ -1,0 +1,144 @@
+
+Magic 8.3 revision 525 - Compiled on Thu Nov 19 19:46:12 CST 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Processing system .magicrc file
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Loading sky130A Device Generator Menu ...
+Using technology "sky130A", version 1.0.530-0-g8afc834
+Warning: Calma reading is not undoable!  I hope that's OK.
+Library written using GDS-II Release 5.0
+Library name: SKY130_BOD
+Reading "M1M2_C_CDNS_797512411010".
+Reading "L1M1_C_CDNS_797512411011".
+Reading "L1M1_C_CDNS_797512411012".
+Reading "M1M2_C_CDNS_797512411013".
+Reading "L1M1_C_CDNS_797512411014".
+Reading "M1M2_C_CDNS_797512411015".
+Reading "M2M3_C_CDNS_797512411016".
+Reading "M1M2_C_CDNS_797512411017".
+Reading "M3M4_C_CDNS_797512411018".
+Reading "M1M2_C_CDNS_797512411019".
+Reading "M2M3_C_CDNS_7975124110110".
+Reading "M1M2_C_CDNS_7975124110111".
+Reading "L1M1_C_CDNS_7975124110112".
+Reading "M1M2_C_CDNS_7975124110113".
+Reading "M2M3_C_CDNS_7975124110114".
+Reading "M3M4_C_CDNS_7975124110115".
+Reading "L1M1_C_CDNS_7975124110116".
+Reading "M2M3_C_CDNS_7975124110117".
+Reading "L1M1_C_CDNS_7975124110118".
+Reading "M2M3_C_CDNS_7975124110119".
+Reading "M3M4_C_CDNS_7975124110120".
+Reading "M3M4_C_CDNS_7975124110121".
+Reading "M3M4_C_CDNS_7975124110122".
+Reading "C150_RES035_L43650".
+Reading "C150_PLVT_W840_L500_NORING".
+Reading "C150_N18_W420_L500_NORING".
+Reading "C150_P18_W840_L500_NORING".
+Reading "C150_RES069_L34365".
+Reading "C150_N18_W1260_L6000_NORING".
+Reading "C150_RES069_L42990".
+Reading "C150_PLVT_W2520_L6000_NORING".
+Reading "GS_BIAS_PMOS_GRING".
+Reading "GS_COMP_NMOS_GRING".
+Reading "GS_COMP_PMOS_GRING".
+Reading "GS_LOGIC_NMOS_GRING".
+Reading "GS_LOGIC_PMOS_GRING".
+Reading "BOD_RES035_L22000".
+Reading "BOD_MIM_12p2X12p2".
+Reading "BOD_N18_W840_L500_NORING".
+Reading "BOD_SCH_NW_TAP".
+Reading "BOD_N18_W1680_L150_4F_NR".
+Reading "BOD_P18_W3360_L150_4F_NR".
+Reading "BOD_N18_W840_L150_2F_NR".
+Reading "BOD_P18_W1680_L150_2F_NR".
+Reading "BOD_P18_W840_L150_1F_NR".
+Reading "BOD_N18_W420_L150_1F_NR".
+Reading "BOD_MIM_10X9".
+Reading "BOD_PMOSCAP_8X5".
+Reading "BOD_MIM_23X9".
+Reading "BOD_MOSCAP_5p5X7p5".
+Reading "BOD_MIM_35X7p5".
+Reading "BOD_MOSCAP_8p5X6p5".
+Reading "BOD_MIM_9X9".
+Reading "BOD_P18_W1680_L500_NORING".
+Reading "BOD_SCH_PSUB_TAP".
+Reading "BOD_BUF_NWA_TAP".
+Reading "BOD_BUF_NWB_TAP".
+Reading "BOD_BUF_PSUB_TAP".
+Reading "SKY130_BOD_TOP".
+DRC style is now "drc(full)"
+Loading DRC CIF style.
+DRC_COUNT 29
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	8313 -8221 8349 0
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	8313 -8222 8349 -8221
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	8929 -8221 8965 0
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	9545 -8221 9581 0
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	10161 -8222 10197 -8221
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	10161 -8221 10197 0
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	10777 -8221 10813 0
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	10777 -8222 10813 -8221
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	11393 -8221 11429 0
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	12009 -8221 12045 0
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	12625 -8222 12661 -8221
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	12625 -8221 12661 0
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	13241 -8221 13277 0
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	13241 -8222 13277 -8221
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	13857 -6497 13893 0
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	13857 -8221 13893 -6497
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	14473 -5887 14509 0
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	14473 -6497 14509 -5887
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	16070 -5887 16174 0
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	16690 -5887 16794 0
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	17310 -5887 17414 0
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	17930 -5887 18034 0
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	18550 -5887 18654 0
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	19170 -5887 19274 0
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	19790 -5887 19894 0
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	20410 -5887 20514 0
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	21030 -5887 21134 0
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	21650 -5887 21754 0
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	22270 -5887 22374 0
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	22890 -5887 22994 0
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	12438 9216 17750 9320
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	12438 8776 17750 8880
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	12438 8336 17750 8440
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	12438 7896 17750 8000
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	12438 7456 17750 7560
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	12438 7016 17750 7120
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	8313 0 8349 1289
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	8929 0 8965 1289
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	8929 1289 8965 1290
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	9545 1289 9581 1290
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	9545 0 9581 1289
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	10161 0 10197 1289
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	10777 0 10813 1289
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	11393 0 11429 1289
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	11393 1289 11429 1290
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	12009 1289 12045 1290
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	12009 0 12045 1289
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	12625 0 12661 1289
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	13241 0 13277 1289
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	13857 0 13893 1289
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	13857 1289 13893 1290
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	14473 0 14509 1289
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	16070 0 16174 1289
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	16070 1289 16174 1290
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	16070 1290 16174 3755
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	16690 0 16794 3755
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	17310 0 17414 3755
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	17930 0 18034 3755
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	18550 0 18654 3755
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	19170 0 19274 3755
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	19790 0 19894 3755
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	20410 0 20514 3755
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	21030 0 21134 3755
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	21650 0 21754 3755
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	22270 0 22374 3755
+DRC_BOX	Width of RPM/URPM < 1.27um (rpm.1)	22890 0 22994 3755
